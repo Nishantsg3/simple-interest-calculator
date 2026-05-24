@@ -1,0 +1,6 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Sandbox & temp files
+git_workflow.sh
